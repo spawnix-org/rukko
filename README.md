@@ -28,4 +28,4 @@ Abra uma [issue aqui](https://github.com/spawnix-org/rukko/issues).
 
 ---
 
-Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Preza](https://github.com/spawnix-org/preza) (promoções da Steam) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
+Feito pela [Spawnix](https://spawnix.org) · Outros projetos: [Trofix](https://github.com/spawnix-org/trofix) (conquistas da Steam) · [Voltra](https://github.com/spawnix-org/voltra) (trainers) · [Falora](https://github.com/spawnix-org/falora) (traduções PT-BR) · [Ludora](https://github.com/spawnix-org/ludora) (notas de jogos) · [Promora](https://github.com/spawnix-org/promora) (promoções da Steam) · [Vértice Invest](https://github.com/spawnix-org/vertice-invest) (investimentos)
